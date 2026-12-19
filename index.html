@@ -622,9 +622,32 @@
       }, 3500);
     }
 
-    document.getElementById("download-cv-btn").addEventListener("click", () => {
-      showToast("CV download requested — attach Profile.pdf in your repo to enable direct download.");
+       document.getElementById("download-cv-btn").addEventListener("click", async () => {
+      const fileUrl = "./profile.pdf";
+      const fileName = "Saurabh_Manoharan_CV.pdf";
+
+      try {
+        const res = await fetch(fileUrl, { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+
+        const blob = await res.blob();
+        const blobUrl = URL.createObjectURL(blob);
+
+        const link = document.createElement("a");
+        link.href = blobUrl;
+        link.download = fileName;
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+
+        setTimeout(() => URL.revokeObjectURL(blobUrl), 1000);
+        showToast("Downloading CV...");
+      } catch (err) {
+        window.open(fileUrl, "_blank", "noopener,noreferrer");
+        showToast("Could not auto-download profile.pdf — opening in a new tab.");
+      }
     });
+
 
     document.getElementById("contact-form").addEventListener("submit", (e) => {
       e.preventDefault();
