@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Saurabh Manoharan | Supply Chain Management Incharge</title>
+  <title>Saurabh Manoharan | Commercial Manager &amp; Supply Chain Leader</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Google Fonts: Playfair Display & Inter -->
@@ -69,38 +69,38 @@
       pointer-events: none;
     }
 
-    /* Atmospheric vignette overlay over canvas for legibility */
+    /* Lighter atmospheric vignette so the background image/sequence remains clearly visible */
     .canvas-vignette {
       position: fixed;
       inset: 0;
       z-index: 1;
       pointer-events: none;
       background:
-        radial-gradient(circle at 18% 50%, rgba(5, 5, 7, 0.72) 0%, rgba(5, 5, 7, 0.28) 45%, rgba(5, 5, 7, 0.72) 100%),
-        linear-gradient(180deg, rgba(5, 5, 7, 0.65) 0%, rgba(5, 5, 7, 0.18) 20%, rgba(5, 5, 7, 0.25) 80%, rgba(5, 5, 7, 0.92) 100%);
+        radial-gradient(circle at 50% 45%, rgba(5, 5, 7, 0.12) 0%, rgba(5, 5, 7, 0.42) 70%, rgba(5, 5, 7, 0.72) 100%),
+        linear-gradient(180deg, rgba(5, 5, 7, 0.45) 0%, rgba(5, 5, 7, 0.08) 22%, rgba(5, 5, 7, 0.12) 78%, rgba(5, 5, 7, 0.78) 100%);
     }
 
-    /* Glassmorphism utility */
+    /* Translucent glassmorphism utility */
     .glass-card {
-      background: rgba(10, 11, 16, 0.58);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      background: rgba(10, 11, 16, 0.38);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.09);
     }
 
     .glass-nav {
-      background: rgba(8, 9, 13, 0.62);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      border: 1px solid rgba(255, 255, 255, 0.11);
-      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+      background: rgba(8, 9, 13, 0.48);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
     }
 
     /* Subtle reveal transitions */
     .reveal {
       opacity: 0;
-      transform: translateY(28px);
+      transform: translateY(24px);
       transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
     }
     .reveal.active {
@@ -123,7 +123,7 @@
 
     /* Gradient Text Accent */
     .text-glow {
-      text-shadow: 0 4px 30px rgba(0, 0, 0, 0.65);
+      text-shadow: 0 4px 32px rgba(0, 0, 0, 0.85);
     }
   </style>
 </head>
@@ -140,14 +140,14 @@
   <header class="fixed top-4 left-1/2 -translate-x-1/2 z-50 w-[92%] max-w-6xl">
     <nav class="glass-nav rounded-full px-5 sm:px-7 py-3 flex items-center justify-between gap-4">
       <a href="#hero" class="font-serif tracking-[0.14em] text-xs sm:text-sm font-semibold text-white uppercase whitespace-nowrap">
-        SAURABH <span class="text-slate-400 font-normal">MANOHARAN</span>
+        SAURABH <span class="text-slate-300 font-normal">MANOHARAN</span>
       </a>
 
       <!-- Desktop Links -->
-      <div class="hidden md:flex items-center gap-7 text-xs tracking-wider uppercase text-slate-300 font-medium">
+      <div class="hidden md:flex items-center gap-7 text-xs tracking-wider uppercase text-slate-200 font-medium">
         <a href="#about" class="hover:text-white transition-colors">About</a>
         <a href="#experience" class="hover:text-white transition-colors">Experience</a>
-        <a href="#projects" class="hover:text-white transition-colors">Projects</a>
+        <a href="#education" class="hover:text-white transition-colors">Education</a>
         <a href="#skills" class="hover:text-white transition-colors">Skills</a>
         <a href="#contact" class="hover:text-white transition-colors">Contact</a>
       </div>
@@ -159,7 +159,7 @@
     </nav>
   </header>
 
-  <!-- Toast Notification (replaces alert()) -->
+  <!-- Toast Notification -->
   <div id="toast" class="fixed bottom-6 right-6 z-50 glass-card rounded-2xl px-5 py-3.5 text-sm text-slate-100 border border-white/15 flex items-center gap-3 translate-y-24 opacity-0 pointer-events-none transition-all duration-300">
     <span class="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]"></span>
     <span id="toast-message">Action completed.</span>
@@ -168,259 +168,225 @@
   <!-- Main Scroll Content Layer -->
   <main class="relative z-10 w-full">
 
-    <!-- 1. HERO SECTION -->
-    <section id="hero" class="min-h-screen flex flex-col justify-center px-6 sm:px-10 lg:px-16 max-w-7xl mx-auto pt-20">
-      <div class="max-w-2xl space-y-6">
-        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full glass-card border border-white/15 text-[11px] tracking-[0.18em] uppercase text-slate-200">
+    <!-- 1. HERO SECTION (Bottom/Left-aligned so center subject remains unobstructed) -->
+    <section id="hero" class="min-h-screen flex flex-col justify-end pb-20 sm:pb-24 px-6 sm:px-10 lg:px-16 max-w-7xl mx-auto pt-24">
+      <div class="max-w-xl space-y-5">
+        <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full glass-card border border-white/15 text-[11px] tracking-[0.18em] uppercase text-slate-100">
           <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-          Open to Global Opportunities
+          Kadoma, Zimbabwe &bull; Solar Industries India Limited
         </div>
 
-        <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.06] text-white text-glow">
+        <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.05] text-white text-glow">
           SAURABH<br />
-          <span class="bg-gradient-to-r from-white via-slate-200 to-slate-400 bg-clip-text text-transparent">MANOHARAN</span>
+          <span class="bg-gradient-to-r from-white via-slate-200 to-slate-300 bg-clip-text text-transparent">MANOHARAN</span>
         </h1>
 
-        <p class="text-base sm:text-lg text-slate-300 font-light leading-relaxed max-w-xl text-glow">
-          Supply Chain Management Incharge &bull; Logistics, Export-Import &amp; Workflow Automation
+        <p class="text-base sm:text-lg text-slate-200 font-light leading-relaxed max-w-lg text-glow">
+          Commercial Manager &ndash; Zimbabwe &bull; Strategic Procurement, Contracts &amp; Operations
         </p>
 
-        <div class="flex flex-wrap items-center gap-4 pt-2">
+        <div class="flex flex-wrap items-center gap-4 pt-1">
           <a href="#experience" class="px-7 py-3.5 rounded-full bg-gradient-to-r from-blue-600/90 to-blue-500/90 hover:from-blue-500 hover:to-blue-400 text-white text-xs font-medium tracking-[0.14em] uppercase shadow-[0_0_28px_rgba(59,130,246,0.35)] transition-all active:scale-95">
             View Experience
           </a>
-          <a href="#contact" class="px-7 py-3.5 rounded-full glass-card hover:bg-white/10 text-white text-xs font-medium tracking-[0.14em] uppercase border border-white/20 transition-all active:scale-95">
+          <a href="#contact" class="px-7 py-3.5 rounded-full glass-card hover:bg-white/15 text-white text-xs font-medium tracking-[0.14em] uppercase border border-white/25 transition-all active:scale-95">
             Get in Touch
           </a>
         </div>
       </div>
 
       <!-- Subtle Scroll Cue -->
-      <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-[10px] tracking-[0.22em] uppercase text-slate-400">
+      <div class="mt-10 flex items-center justify-between text-[10px] tracking-[0.22em] uppercase text-slate-300/80">
         <span>Scroll to Explore</span>
-        <div class="w-px h-8 bg-gradient-to-b from-white/50 to-transparent"></div>
+        <div class="w-24 h-px bg-gradient-to-r from-white/50 to-transparent"></div>
       </div>
     </section>
 
-    <!-- 2. ABOUT SECTION (Left-aligned glass card so center canvas breathes) -->
-    <section id="about" class="min-h-[85vh] flex items-center px-6 sm:px-10 lg:px-16 max-w-7xl mx-auto py-24">
-      <div class="reveal glass-card rounded-3xl p-8 sm:p-10 max-w-xl border-l-2 border-l-blue-500/70">
-        <p class="text-[11px] tracking-[0.22em] uppercase text-blue-400 font-medium mb-3">01 / Profile</p>
-        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-white mb-5">Bridging Global Logistics with Automation</h2>
-        <p class="text-slate-300 text-sm sm:text-base leading-relaxed font-light mb-5">
-          I hold an <strong class="text-white font-medium">MBA &amp; PGDEXIM</strong> from the Symbiosis Centre for Distance Learning, Pune, backed by <strong class="text-white font-medium">4+ years of hands-on experience</strong> in supply chain management, international trade, and plant logistics across India and Zambia.
+    <!-- 2. ABOUT SECTION (Left-anchored slim card) -->
+    <section id="about" class="min-h-[85vh] flex items-center justify-start px-6 sm:px-10 lg:px-16 max-w-7xl mx-auto py-24">
+      <div class="reveal glass-card rounded-3xl p-7 sm:p-9 max-w-md border-l-2 border-l-blue-500/80">
+        <p class="text-[11px] tracking-[0.22em] uppercase text-blue-400 font-medium mb-2.5">01 / Profile</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-white mb-4 text-glow">Strategic Contracts &amp; Supply Chains</h2>
+        <p class="text-slate-200 text-sm leading-relaxed font-light mb-4">
+          I am a <strong class="text-white font-medium">Commercial Manager at Solar Nitrochemicals Zimbabwe Limited</strong> (Solar Industries India Limited), driving value through strategic contracts, procurement, and supply chain integration.
         </p>
-        <p class="text-slate-300 text-sm sm:text-base leading-relaxed font-light mb-7">
-          Currently based in the Copperbelt region of Zambia (<span class="text-slate-200">Kitwe / Chambishi</span>) with roots in <span class="text-slate-200">Pune, India</span>, I specialize in stabilizing multi-site operations and replacing manual paperwork with fast, offline-ready digital tools.
+        <p class="text-slate-200 text-sm leading-relaxed font-light mb-6">
+          Experienced across <span class="text-white">Zimbabwe, Zambia, and India</span> in contract negotiation, strategic sourcing, and compliant cross-border operations.
         </p>
 
-        <div class="grid grid-cols-3 gap-4 pt-5 border-t border-white/10">
+        <div class="grid grid-cols-3 gap-4 pt-4 border-t border-white/15">
           <div>
             <div class="font-serif text-2xl sm:text-3xl font-semibold text-white">4+</div>
-            <div class="text-[11px] text-slate-400 uppercase tracking-wider mt-1">Years Exp.</div>
+            <div class="text-[10px] text-slate-300 uppercase tracking-wider mt-1">Years Exp.</div>
           </div>
           <div>
             <div class="font-serif text-2xl sm:text-3xl font-semibold text-white">3</div>
-            <div class="text-[11px] text-slate-400 uppercase tracking-wider mt-1">Plant Sites</div>
+            <div class="text-[10px] text-slate-300 uppercase tracking-wider mt-1">Countries</div>
           </div>
           <div>
-            <div class="font-serif text-2xl sm:text-3xl font-semibold text-white">6+</div>
-            <div class="text-[11px] text-slate-400 uppercase tracking-wider mt-1">Tools Built</div>
+            <div class="font-serif text-2xl sm:text-3xl font-semibold text-white">PGDEXIM</div>
+            <div class="text-[10px] text-slate-300 uppercase tracking-wider mt-1">Trade Cert.</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 3. EXPERIENCE SECTION (Right-aligned so subject portrait breathes) -->
+    <!-- 3. EXPERIENCE SECTION (Right-anchored so left/center visual stays open) -->
     <section id="experience" class="min-h-[95vh] flex items-center justify-end px-6 sm:px-10 lg:px-16 max-w-7xl mx-auto py-24">
-      <div class="reveal w-full max-w-2xl space-y-6">
-        <div class="mb-4">
-          <p class="text-[11px] tracking-[0.22em] uppercase text-red-400 font-medium mb-2">02 / Career</p>
+      <div class="reveal w-full max-w-xl space-y-5">
+        <div class="mb-3">
+          <p class="text-[11px] tracking-[0.22em] uppercase text-red-400 font-medium mb-1.5">02 / Career</p>
           <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-white text-glow">Experience</h2>
         </div>
 
-        <!-- Solar Explochem Zambia Limited -->
-        <div class="glass-card rounded-2xl p-6 sm:p-7 border-l-2 border-l-red-500/70 hover:bg-white/[0.04] transition-colors">
-          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
-            <h3 class="text-lg font-semibold text-white">Solar Explochem Zambia Limited</h3>
-            <span class="text-xs font-medium tracking-wider uppercase text-red-400">Kitwe / Chambishi, ZM</span>
+        <!-- Solar Industries India Limited -->
+        <div class="glass-card rounded-2xl p-6 border-l-2 border-l-red-500/80 space-y-4">
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="text-lg font-semibold text-white">Solar Industries India Limited</h3>
+            <span class="text-xs font-medium tracking-wider uppercase text-red-400">2 yrs 2 mos</span>
           </div>
-          <p class="text-xs uppercase tracking-widest text-slate-400 mb-3">SCM Incharge &ndash; Logistics &amp; Operations</p>
-          <p class="text-sm text-slate-300 leading-relaxed font-light">
-            Directing end-to-end supply chain operations across <strong class="text-white font-medium">SEZL, DMC, and 15MCC</strong> sites. Leading RMPM planning, fleet fuel tank accounting, air/sea inbound &amp; outbound shipments, and inventory governance.
-          </p>
+
+          <div class="pl-4 border-l border-red-500/40">
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <p class="text-sm font-medium text-white">Commercial Manager</p>
+              <span class="text-[11px] text-slate-300">Apr 2026 &ndash; Present (9 mos)</span>
+            </div>
+            <p class="text-[11px] uppercase tracking-widest text-blue-300 mt-0.5 mb-1.5">Kadoma, Mashonaland West, Zimbabwe</p>
+            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed font-light">
+              Solar Nitrochemicals Zimbabwe Limited &mdash; strategic contracts, procurement, supplier ecosystem management, and supply chain integration.
+            </p>
+          </div>
+
+          <div class="pl-4 border-l border-white/20">
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <p class="text-sm font-medium text-white">SCM Incharge &ndash; Logistics &amp; Operations</p>
+              <span class="text-[11px] text-slate-300">Nov 2024 &ndash; Apr 2026 (1 yr 6 mos)</span>
+            </div>
+            <p class="text-[11px] uppercase tracking-widest text-slate-300 mt-0.5 mb-1.5">Kitwe, Copperbelt Province, Zambia</p>
+            <ul class="text-xs sm:text-sm text-slate-200 leading-relaxed font-light space-y-1 list-disc list-inside marker:text-red-400">
+              <li>In-house &amp; 3PL logistics, order execution, delivery, and storage capacity management</li>
+              <li>Import &amp; export for raw materials and final goods; raw material planning</li>
+              <li>Local &amp; overseas procurement, vendor negotiation, and OTIF &amp; FIFO compliance</li>
+            </ul>
+          </div>
         </div>
 
-        <!-- Baramati Agro Limited -->
-        <div class="glass-card rounded-2xl p-6 sm:p-7 hover:bg-white/[0.04] transition-colors">
-          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
-            <h3 class="text-lg font-semibold text-white">Baramati Agro Limited</h3>
-            <span class="text-xs font-medium tracking-wider uppercase text-blue-400">India</span>
+        <!-- Baramati Agro Ltd -->
+        <div class="glass-card rounded-2xl p-6 space-y-4">
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="text-lg font-semibold text-white">Baramati Agro Ltd</h3>
+            <span class="text-xs font-medium tracking-wider uppercase text-blue-400">1 yr 4 mos</span>
           </div>
-          <p class="text-xs uppercase tracking-widest text-slate-400 mb-3">Export Logistics &amp; Freight Coordinator</p>
-          <p class="text-sm text-slate-300 leading-relaxed font-light">
-            Managed export documentation, international freight coordination, customs compliance, and multi-carrier dispatch scheduling to ensure on-time global deliveries.
-          </p>
+
+          <div class="pl-4 border-l border-blue-500/40">
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <p class="text-sm font-medium text-white">Officer &ndash; Supply Chain Management</p>
+              <span class="text-[11px] text-slate-300">Apr 2024 &ndash; Sep 2024 (6 mos)</span>
+            </div>
+            <p class="text-[11px] uppercase tracking-widest text-slate-300 mt-0.5 mb-1.5">Pune District, Maharashtra, India</p>
+            <ul class="text-xs sm:text-sm text-slate-200 leading-relaxed font-light space-y-1 list-disc list-inside marker:text-blue-400">
+              <li>Order management &amp; UK customer key accounts handling</li>
+              <li>Export shipments (Sea &amp; Air), customs clearance, and documentation</li>
+              <li>Freight negotiation, forecasting, vendor management, and air/sea bookings</li>
+            </ul>
+          </div>
+
+          <div class="pl-4 border-l border-white/20">
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <p class="text-sm font-medium text-white">Jr Officer &ndash; Supply Chain Management</p>
+              <span class="text-[11px] text-slate-300">Jun 2023 &ndash; Mar 2024 (10 mos)</span>
+            </div>
+            <p class="text-[11px] uppercase tracking-widest text-slate-300 mt-0.5">Pune District, Maharashtra, India</p>
+          </div>
         </div>
 
-        <!-- UPS Logistics -->
-        <div class="glass-card rounded-2xl p-6 sm:p-7 hover:bg-white/[0.04] transition-colors">
-          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
-            <h3 class="text-lg font-semibold text-white">UPS Logistics</h3>
-            <span class="text-xs font-medium tracking-wider uppercase text-slate-400">Pune, India</span>
+        <!-- SAMSON FREIGHT PVT LTD -->
+        <div class="glass-card rounded-2xl p-6">
+          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
+            <h3 class="text-lg font-semibold text-white">SAMSON FREIGHT PVT LTD</h3>
+            <span class="text-xs font-medium tracking-wider uppercase text-slate-300">Jul 2022 &ndash; Jun 2023 (1 yr)</span>
           </div>
-          <p class="text-xs uppercase tracking-widest text-slate-400 mb-3">Freight Coordinator</p>
-          <p class="text-sm text-slate-300 leading-relaxed font-light">
-            Coordinated freight bookings, shipment tracking, customs clearance workflows, and stakeholder reporting across high-volume international lanes.
+          <p class="text-xs uppercase tracking-widest text-slate-300 mb-1.5">Export Coordinator &bull; Pune District, Maharashtra, India</p>
+          <p class="text-sm text-slate-200 leading-relaxed font-light">
+            Export freight bookings, shipment tracking, customs clearance workflows, and stakeholder reporting.
           </p>
-        </div>
-
-        <!-- Prior Regional Exposure -->
-        <div class="glass-card rounded-2xl p-5 sm:p-6 flex items-center justify-between gap-4 border border-white/10">
-          <div>
-            <h3 class="text-sm font-semibold text-white">Regional Exposure &bull; Harare, Zimbabwe</h3>
-            <p class="text-xs text-slate-400 mt-1">Prior offer &amp; cross-border Southern African logistics experience supporting regional mining supply corridors.</p>
-          </div>
-          <span class="shrink-0 w-2 h-2 rounded-full bg-blue-400/80"></span>
         </div>
       </div>
     </section>
 
-    <!-- 4. KEY PROJECTS & AUTOMATION -->
-    <section id="projects" class="min-h-screen flex flex-col justify-center px-6 sm:px-10 lg:px-16 max-w-7xl mx-auto py-24">
-      <div class="reveal mb-10 max-w-xl">
-        <p class="text-[11px] tracking-[0.22em] uppercase text-blue-400 font-medium mb-2">03 / Systems &amp; Impact</p>
-        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-white text-glow">Key Projects &amp; Automation</h2>
-      </div>
+    <!-- 4. EDUCATION SECTION (Compact cards leaving visual breathing room) -->
+    <section id="education" class="min-h-[65vh] flex items-center px-6 sm:px-10 lg:px-16 max-w-7xl mx-auto py-20">
+      <div class="reveal w-full">
+        <div class="mb-7">
+          <p class="text-[11px] tracking-[0.22em] uppercase text-blue-400 font-medium mb-1.5">03 / Credentials</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-white text-glow">Education</h2>
+        </div>
 
-      <div class="reveal grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-        <!-- Project 1 -->
-        <article class="glass-card rounded-2xl p-6 flex flex-col justify-between hover:border-blue-500/40 transition-all group">
-          <div>
-            <div class="flex items-center justify-between mb-4">
-              <span class="text-[10px] tracking-[0.18em] uppercase px-2.5 py-1 rounded-full bg-blue-500/15 text-blue-300 border border-blue-500/25">Desktop App</span>
-              <span class="text-xs text-slate-500">01</span>
-            </div>
-            <h3 class="text-lg font-semibold text-white mb-2 group-hover:text-blue-300 transition-colors">DocPro+</h3>
-            <p class="text-sm text-slate-300 font-light leading-relaxed">
-              Offline desktop application built with HTML/JS, MS Access, and Electron for generating Commercial Invoices, Packing Lists, and Road Manifests with zero manual re-entry.
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div class="glass-card rounded-2xl p-6 border-t-2 border-t-blue-500/80">
+            <span class="text-[11px] uppercase tracking-widest text-blue-400">Jan 2024 &ndash; Mar 2026</span>
+            <h3 class="text-base font-semibold text-white mt-2 mb-1">PGDEXIM &ndash; Export &amp; Import</h3>
+            <p class="text-xs text-slate-300 mb-2.5">Symbiosis Centre for Distance Learning</p>
+            <p class="text-xs text-slate-200 font-light leading-relaxed">
+              Post Graduate Diploma in Export &amp; Import, Logistics, Materials, and Supply Chain Management.
             </p>
           </div>
-          <div class="mt-5 pt-4 border-t border-white/10 text-[11px] text-slate-400 uppercase tracking-wider">Electron &bull; MS Access &bull; JS</div>
-        </article>
 
-        <!-- Project 2 -->
-        <article class="glass-card rounded-2xl p-6 flex flex-col justify-between hover:border-red-500/40 transition-all group">
-          <div>
-            <div class="flex items-center justify-between mb-4">
-              <span class="text-[10px] tracking-[0.18em] uppercase px-2.5 py-1 rounded-full bg-red-500/15 text-red-300 border border-red-500/25">Industrial IoT</span>
-              <span class="text-xs text-slate-500">02</span>
-            </div>
-            <h3 class="text-lg font-semibold text-white mb-2 group-hover:text-red-300 transition-colors">Zebra ZPL Label Generator</h3>
-            <p class="text-sm text-slate-300 font-light leading-relaxed">
-              Custom ZPL thermal label generator engineered for Zebra ZT411 / ZT231IN printers to print serialized QR case stickers accurately on the plant floor.
+          <div class="glass-card rounded-2xl p-6 border-t-2 border-t-red-500/80">
+            <span class="text-[11px] uppercase tracking-widest text-red-400">2020 &ndash; 2022</span>
+            <h3 class="text-base font-semibold text-white mt-2 mb-1">MBA &ndash; Operations, SCM &amp; HR</h3>
+            <p class="text-xs text-slate-300 mb-2.5">Savitribai Phule Pune University</p>
+            <p class="text-xs text-slate-200 font-light leading-relaxed">
+              Operations and Supply Chain Management &amp; Human Resource; Logistics, Materials &amp; Supply Chain Management.
             </p>
           </div>
-          <div class="mt-5 pt-4 border-t border-white/10 text-[11px] text-slate-400 uppercase tracking-wider">ZPL &bull; ZT411 / ZT231IN &bull; QR</div>
-        </article>
 
-        <!-- Project 3 -->
-        <article class="glass-card rounded-2xl p-6 flex flex-col justify-between hover:border-blue-500/40 transition-all group">
-          <div>
-            <div class="flex items-center justify-between mb-4">
-              <span class="text-[10px] tracking-[0.18em] uppercase px-2.5 py-1 rounded-full bg-blue-500/15 text-blue-300 border border-blue-500/25">Offline Web</span>
-              <span class="text-xs text-slate-500">03</span>
-            </div>
-            <h3 class="text-lg font-semibold text-white mb-2 group-hover:text-blue-300 transition-colors">Magazine Daily Report App</h3>
-            <p class="text-sm text-slate-300 font-light leading-relaxed">
-              Offline-first web application powered by IndexedDB and MS Access sync for rapid daily magazine stock reconciliation and audit-ready reporting.
+          <div class="glass-card rounded-2xl p-6 border-t-2 border-t-slate-300/70">
+            <span class="text-[11px] uppercase tracking-widest text-slate-300">Jun 2017 &ndash; Mar 2020</span>
+            <h3 class="text-base font-semibold text-white mt-2 mb-1">Bachelor of Commerce (BCom)</h3>
+            <p class="text-xs text-slate-300 mb-2.5">Savitribai Phule Pune University</p>
+            <p class="text-xs text-slate-200 font-light leading-relaxed">
+              Major in Marketing.
             </p>
           </div>
-          <div class="mt-5 pt-4 border-t border-white/10 text-[11px] text-slate-400 uppercase tracking-wider">IndexedDB &bull; HTML/JS &bull; Access</div>
-        </article>
-
-        <!-- Project 4 -->
-        <article class="glass-card rounded-2xl p-6 flex flex-col justify-between hover:border-red-500/40 transition-all group">
-          <div>
-            <div class="flex items-center justify-between mb-4">
-              <span class="text-[10px] tracking-[0.18em] uppercase px-2.5 py-1 rounded-full bg-red-500/15 text-red-300 border border-red-500/25">Mobile App</span>
-              <span class="text-xs text-slate-500">04</span>
-            </div>
-            <h3 class="text-lg font-semibold text-white mb-2 group-hover:text-red-300 transition-colors">Google AppSheet Inventory</h3>
-            <p class="text-sm text-slate-300 font-light leading-relaxed">
-              Mobile-first inventory tracking application enabling field teams to log material movements, verify stock counts, and trigger low-stock alerts in real time.
-            </p>
-          </div>
-          <div class="mt-5 pt-4 border-t border-white/10 text-[11px] text-slate-400 uppercase tracking-wider">Google AppSheet &bull; Cloud</div>
-        </article>
-
-        <!-- Project 5 -->
-        <article class="glass-card rounded-2xl p-6 flex flex-col justify-between hover:border-blue-500/40 transition-all group">
-          <div>
-            <div class="flex items-center justify-between mb-4">
-              <span class="text-[10px] tracking-[0.18em] uppercase px-2.5 py-1 rounded-full bg-blue-500/15 text-blue-300 border border-blue-500/25">Analytics</span>
-              <span class="text-xs text-slate-500">05</span>
-            </div>
-            <h3 class="text-lg font-semibold text-white mb-2 group-hover:text-blue-300 transition-colors">Stock &amp; Diesel Workbooks</h3>
-            <p class="text-sm text-slate-300 font-light leading-relaxed">
-              Automated Excel VBA and Power Pivot/DAX workbooks tracking fleet diesel tank consumption, variance analysis, and multi-site raw material balances.
-            </p>
-          </div>
-          <div class="mt-5 pt-4 border-t border-white/10 text-[11px] text-slate-400 uppercase tracking-wider">VBA &bull; Power Pivot &bull; DAX</div>
-        </article>
-
-        <!-- Project 6 -->
-        <article class="glass-card rounded-2xl p-6 flex flex-col justify-between hover:border-red-500/40 transition-all group">
-          <div>
-            <div class="flex items-center justify-between mb-4">
-              <span class="text-[10px] tracking-[0.18em] uppercase px-2.5 py-1 rounded-full bg-red-500/15 text-red-300 border border-red-500/25">Commercial</span>
-              <span class="text-xs text-slate-500">06</span>
-            </div>
-            <h3 class="text-lg font-semibold text-white mb-2 group-hover:text-red-300 transition-colors">15-Month ANFO Tender &amp; SLA</h3>
-            <p class="text-sm text-slate-300 font-light leading-relaxed">
-              Structured and executed a 15-month ANFO transportation tender and service level agreement for Fifteen MCC, optimizing route safety and cost predictability.
-            </p>
-          </div>
-          <div class="mt-5 pt-4 border-t border-white/10 text-[11px] text-slate-400 uppercase tracking-wider">Tendering &bull; SLA &bull; Fleet</div>
-        </article>
+        </div>
       </div>
     </section>
 
-    <!-- 5. TECHNICAL & DOMAIN SKILLS -->
-    <section id="skills" class="min-h-[75vh] flex items-center px-6 sm:px-10 lg:px-16 max-w-7xl mx-auto py-24">
-      <div class="reveal w-full glass-card rounded-3xl p-8 sm:p-10">
+    <!-- 5. TOP SKILLS & CAPABILITIES -->
+    <section id="skills" class="min-h-[65vh] flex items-center px-6 sm:px-10 lg:px-16 max-w-7xl mx-auto py-20">
+      <div class="reveal w-full glass-card rounded-3xl p-7 sm:p-10">
         <p class="text-[11px] tracking-[0.22em] uppercase text-red-400 font-medium mb-2">04 / Capabilities</p>
-        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-white mb-8">Technical &amp; Domain Skills</h2>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-white mb-7 text-glow">Top Skills &amp; Capabilities</h2>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-          <!-- Domain Skills -->
           <div>
             <h3 class="text-xs uppercase tracking-[0.2em] text-blue-400 font-semibold mb-4 flex items-center gap-2">
               <span class="w-1.5 h-1.5 rounded-full bg-blue-400"></span>
-              Supply Chain &amp; Trade
+              Commercial, Supply Chain &amp; Trade
             </h3>
             <div class="flex flex-wrap gap-2.5">
-              <span class="px-4 py-2 rounded-full text-xs sm:text-sm bg-white/5 border border-white/12 text-slate-200 hover:bg-blue-500/15 hover:border-blue-400/40 transition-colors">Export-Import</span>
-              <span class="px-4 py-2 rounded-full text-xs sm:text-sm bg-white/5 border border-white/12 text-slate-200 hover:bg-blue-500/15 hover:border-blue-400/40 transition-colors">Procurement</span>
-              <span class="px-4 py-2 rounded-full text-xs sm:text-sm bg-white/5 border border-white/12 text-slate-200 hover:bg-blue-500/15 hover:border-blue-400/40 transition-colors">Multi-Location Inventory</span>
-              <span class="px-4 py-2 rounded-full text-xs sm:text-sm bg-white/5 border border-white/12 text-slate-200 hover:bg-blue-500/15 hover:border-blue-400/40 transition-colors">Fleet &amp; Fuel Accounting</span>
-              <span class="px-4 py-2 rounded-full text-xs sm:text-sm bg-white/5 border border-white/12 text-slate-200 hover:bg-blue-500/15 hover:border-blue-400/40 transition-colors">Freight &amp; Customs</span>
+              <span class="px-4 py-2 rounded-full text-xs sm:text-sm bg-white/10 border border-white/15 text-slate-100">Procurement</span>
+              <span class="px-4 py-2 rounded-full text-xs sm:text-sm bg-white/10 border border-white/15 text-slate-100">Raw Materials</span>
+              <span class="px-4 py-2 rounded-full text-xs sm:text-sm bg-white/10 border border-white/15 text-slate-100">Storage</span>
+              <span class="px-4 py-2 rounded-full text-xs sm:text-sm bg-white/10 border border-white/15 text-slate-100">Contract Negotiation</span>
+              <span class="px-4 py-2 rounded-full text-xs sm:text-sm bg-white/10 border border-white/15 text-slate-100">Strategic Sourcing</span>
+              <span class="px-4 py-2 rounded-full text-xs sm:text-sm bg-white/10 border border-white/15 text-slate-100">Export-Import</span>
+              <span class="px-4 py-2 rounded-full text-xs sm:text-sm bg-white/10 border border-white/15 text-slate-100">OTIF &amp; FIFO</span>
             </div>
           </div>
 
-          <!-- Tech & Automation Skills -->
           <div>
             <h3 class="text-xs uppercase tracking-[0.2em] text-red-400 font-semibold mb-4 flex items-center gap-2">
               <span class="w-1.5 h-1.5 rounded-full bg-red-400"></span>
-              Tech &amp; Automation
+              Operations &amp; Reporting
             </h3>
             <div class="flex flex-wrap gap-2.5">
-              <span class="px-4 py-2 rounded-full text-xs sm:text-sm bg-white/5 border border-white/12 text-slate-200 hover:bg-red-500/15 hover:border-red-400/40 transition-colors">Excel VBA &amp; Power Pivot/DAX</span>
-              <span class="px-4 py-2 rounded-full text-xs sm:text-sm bg-white/5 border border-white/12 text-slate-200 hover:bg-red-500/15 hover:border-red-400/40 transition-colors">MS Access</span>
-              <span class="px-4 py-2 rounded-full text-xs sm:text-sm bg-white/5 border border-white/12 text-slate-200 hover:bg-red-500/15 hover:border-red-400/40 transition-colors">Google AppSheet</span>
-              <span class="px-4 py-2 rounded-full text-xs sm:text-sm bg-white/5 border border-white/12 text-slate-200 hover:bg-red-500/15 hover:border-red-400/40 transition-colors">SharePoint</span>
-              <span class="px-4 py-2 rounded-full text-xs sm:text-sm bg-white/5 border border-white/12 text-slate-200 hover:bg-red-500/15 hover:border-red-400/40 transition-colors">HTML / JS / Electron</span>
-              <span class="px-4 py-2 rounded-full text-xs sm:text-sm bg-white/5 border border-white/12 text-slate-200 hover:bg-red-500/15 hover:border-red-400/40 transition-colors">ZPL Thermal Printing</span>
+              <span class="px-4 py-2 rounded-full text-xs sm:text-sm bg-white/10 border border-white/15 text-slate-100">3PL &amp; In-House Logistics</span>
+              <span class="px-4 py-2 rounded-full text-xs sm:text-sm bg-white/10 border border-white/15 text-slate-100">Customs &amp; Documentation</span>
+              <span class="px-4 py-2 rounded-full text-xs sm:text-sm bg-white/10 border border-white/15 text-slate-100">Freight Forecasting</span>
+              <span class="px-4 py-2 rounded-full text-xs sm:text-sm bg-white/10 border border-white/15 text-slate-100">Vendor Management</span>
+              <span class="px-4 py-2 rounded-full text-xs sm:text-sm bg-white/10 border border-white/15 text-slate-100">Order Execution</span>
             </div>
           </div>
         </div>
@@ -428,54 +394,60 @@
     </section>
 
     <!-- 6. CONTACT SECTION -->
-    <section id="contact" class="min-h-[80vh] flex items-center justify-center px-6 sm:px-10 lg:px-16 max-w-5xl mx-auto py-24">
-      <div class="reveal w-full glass-card rounded-3xl p-8 sm:p-12 border border-white/15">
+    <section id="contact" class="min-h-[75vh] flex items-center justify-center px-6 sm:px-10 lg:px-16 max-w-5xl mx-auto py-20">
+      <div class="reveal w-full glass-card rounded-3xl p-8 sm:p-11 border border-white/15">
         <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
           <div>
             <p class="text-[11px] tracking-[0.22em] uppercase text-blue-400 font-medium mb-2">05 / Connect</p>
             <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-white mb-4">Let&rsquo;s Build Resilient Supply Chains</h2>
-            <p class="text-sm text-slate-300 font-light leading-relaxed mb-8">
-              Available for global supply chain leadership, logistics operations, and workflow automation opportunities.
+            <p class="text-sm text-slate-200 font-light leading-relaxed mb-7">
+              Available for commercial leadership, strategic procurement, and cross-border supply chain opportunities.
             </p>
 
             <div class="space-y-4 text-sm">
-              <div class="flex items-center gap-3 text-slate-200">
-                <span class="w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-blue-400">@</span>
+              <div class="flex items-center gap-3 text-slate-100">
+                <span class="w-9 h-9 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-blue-400">@</span>
                 <div>
-                  <div class="text-[10px] uppercase tracking-widest text-slate-400">Email</div>
-                  <a href="mailto:saurabh.manoharan@example.com" class="hover:text-blue-400 transition-colors">saurabh.manoharan@example.com</a>
+                  <div class="text-[10px] uppercase tracking-widest text-slate-300">Email</div>
+                  <a href="mailto:saurabh.manoharan@gmail.com" class="hover:text-blue-400 transition-colors">saurabh.manoharan@gmail.com</a>
                 </div>
               </div>
-              <div class="flex items-center gap-3 text-slate-200">
-                <span class="w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-red-400 font-semibold text-xs">in</span>
+              <div class="flex items-center gap-3 text-slate-100">
+                <span class="w-9 h-9 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-red-400 font-semibold text-xs">in</span>
                 <div>
-                  <div class="text-[10px] uppercase tracking-widest text-slate-400">LinkedIn</div>
-                  <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="hover:text-red-400 transition-colors">linkedin.com/in/saurabh-manoharan</a>
+                  <div class="text-[10px] uppercase tracking-widest text-slate-300">LinkedIn</div>
+                  <a href="https://www.linkedin.com/in/saurabhmanoharan" target="_blank" rel="noopener noreferrer" class="hover:text-red-400 transition-colors">linkedin.com/in/saurabhmanoharan</a>
                 </div>
               </div>
-              <div class="flex items-center gap-3 text-slate-200">
-                <span class="w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-slate-300 text-xs">&#9906;</span>
+              <div class="flex items-center gap-3 text-slate-100">
+                <span class="w-9 h-9 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-emerald-400 text-xs">&#8599;</span>
                 <div>
-                  <div class="text-[10px] uppercase tracking-widest text-slate-400">Locations</div>
-                  <span>Kitwe / Chambishi, Zambia &amp; Pune, India</span>
+                  <div class="text-[10px] uppercase tracking-widest text-slate-300">Portfolio Reference</div>
+                  <a href="https://saurabh181099.github.io/saurabh-portfolio/" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition-colors">saurabh181099.github.io/saurabh-portfolio/</a>
+                </div>
+              </div>
+              <div class="flex items-center gap-3 text-slate-100">
+                <span class="w-9 h-9 rounded-full bg-white/10 border border-white/15 flex items-center justify-center text-slate-200 text-xs">&#9906;</span>
+                <div>
+                  <div class="text-[10px] uppercase tracking-widest text-slate-300">Location</div>
+                  <span>Kadoma, Mashonaland West Province, Zimbabwe</span>
                 </div>
               </div>
             </div>
           </div>
 
-          <!-- Contact Form UI -->
           <form id="contact-form" class="space-y-4">
             <div>
-              <label for="name" class="block text-[11px] uppercase tracking-widest text-slate-400 mb-1.5">Your Name</label>
-              <input id="name" type="text" required placeholder="Jane Doe" class="w-full rounded-xl bg-white/5 border border-white/15 px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-blue-500/70 transition-colors" />
+              <label for="name" class="block text-[11px] uppercase tracking-widest text-slate-300 mb-1.5">Your Name</label>
+              <input id="name" type="text" required placeholder="Jane Doe" class="w-full rounded-xl bg-black/35 border border-white/15 px-4 py-3 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-blue-500/70 transition-colors" />
             </div>
             <div>
-              <label for="email" class="block text-[11px] uppercase tracking-widest text-slate-400 mb-1.5">Email Address</label>
-              <input id="email" type="email" required placeholder="jane@company.com" class="w-full rounded-xl bg-white/5 border border-white/15 px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-blue-500/70 transition-colors" />
+              <label for="email" class="block text-[11px] uppercase tracking-widest text-slate-300 mb-1.5">Email Address</label>
+              <input id="email" type="email" required placeholder="jane@company.com" class="w-full rounded-xl bg-black/35 border border-white/15 px-4 py-3 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-blue-500/70 transition-colors" />
             </div>
             <div>
-              <label for="message" class="block text-[11px] uppercase tracking-widest text-slate-400 mb-1.5">Message</label>
-              <textarea id="message" rows="3" required placeholder="Tell me about the role or project..." class="w-full rounded-xl bg-white/5 border border-white/15 px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-red-500/70 transition-colors resize-none"></textarea>
+              <label for="message" class="block text-[11px] uppercase tracking-widest text-slate-300 mb-1.5">Message</label>
+              <textarea id="message" rows="3" required placeholder="Tell me about the role or inquiry..." class="w-full rounded-xl bg-black/35 border border-white/15 px-4 py-3 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-red-500/70 transition-colors resize-none"></textarea>
             </div>
             <button type="submit" id="submit-btn" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-blue-600 to-red-600 hover:from-blue-500 hover:to-red-500 text-white text-xs font-semibold tracking-[0.16em] uppercase shadow-[0_0_24px_rgba(239,68,68,0.28)] transition-all active:scale-[0.99]">
               Send Message
@@ -485,7 +457,7 @@
       </div>
     </section>
 
-    <footer class="py-10 text-center text-xs tracking-widest uppercase text-slate-500">
+    <footer class="py-10 text-center text-xs tracking-widest uppercase text-slate-400">
       &copy; 2026 Saurabh Manoharan &bull; All Rights Reserved
     </footer>
   </main>
@@ -506,20 +478,16 @@
     let scrollFraction = 0;
     let smoothScroll = 0;
 
-    // Helper for frame filename: ezgif-frame-001.jpg ... ezgif-frame-097.jpg
     const currentFrame = (index) =>
       `ezgif-frame-${String(index).padStart(3, "0")}.jpg`;
 
-    // Preload local frames gracefully; fall back to procedural studio animation if unavailable
     for (let i = 1; i <= frameCount; i++) {
       const img = new Image();
       img.src = currentFrame(i);
       img.onload = () => {
         hasLocalFrames = true;
       };
-      img.onerror = () => {
-        // Silently ignore missing local frame files in preview environments
-      };
+      img.onerror = () => {};
       images.push(img);
     }
 
@@ -547,44 +515,39 @@
       return true;
     }
 
-    // Procedural red & blue studio lighting fallback canvas
     function drawProceduralStudio(timeSec, progress) {
       const w = canvas.width;
       const h = canvas.height;
 
-      // Obsidian studio base
       ctx.fillStyle = "#050507";
       ctx.fillRect(0, 0, w, h);
 
-      // Electric blue atmospheric rim light (sweeps subtly with scroll & time)
-      const blueX = w * (0.22 + Math.sin(progress * Math.PI * 1.6 + timeSec * 0.25) * 0.12);
+      const blueX = w * (0.25 + Math.sin(progress * Math.PI * 1.6 + timeSec * 0.25) * 0.12);
       const blueY = h * (0.38 + Math.cos(progress * Math.PI + timeSec * 0.2) * 0.14);
       const blueGrad = ctx.createRadialGradient(blueX, blueY, w * 0.02, blueX, blueY, w * 0.55);
-      blueGrad.addColorStop(0, "rgba(59, 130, 246, 0.34)");
-      blueGrad.addColorStop(0.45, "rgba(37, 99, 235, 0.12)");
+      blueGrad.addColorStop(0, "rgba(59, 130, 246, 0.36)");
+      blueGrad.addColorStop(0.45, "rgba(37, 99, 235, 0.13)");
       blueGrad.addColorStop(1, "rgba(5, 5, 7, 0)");
       ctx.fillStyle = blueGrad;
       ctx.fillRect(0, 0, w, h);
 
-      // Crimson red atmospheric rim light (opposes blue light)
-      const redX = w * (0.78 - Math.sin(progress * Math.PI * 1.4 + timeSec * 0.22) * 0.12);
+      const redX = w * (0.75 - Math.sin(progress * Math.PI * 1.4 + timeSec * 0.22) * 0.12);
       const redY = h * (0.42 + Math.sin(progress * Math.PI * 0.9 + timeSec * 0.18) * 0.15);
       const redGrad = ctx.createRadialGradient(redX, redY, w * 0.02, redX, redY, w * 0.52);
-      redGrad.addColorStop(0, "rgba(239, 68, 68, 0.32)");
-      redGrad.addColorStop(0.45, "rgba(220, 38, 38, 0.11)");
+      redGrad.addColorStop(0, "rgba(239, 68, 68, 0.34)");
+      redGrad.addColorStop(0.45, "rgba(220, 38, 38, 0.12)");
       redGrad.addColorStop(1, "rgba(5, 5, 7, 0)");
       ctx.fillStyle = redGrad;
       ctx.fillRect(0, 0, w, h);
 
-      // Stylized studio portrait silhouette ring / subtle halo reacting to scroll
       const centerX = w * (0.5 + (0.5 - progress) * 0.06);
-      const centerY = h * 0.48;
-      const radius = Math.min(w, h) * (0.22 + Math.sin(progress * Math.PI) * 0.04);
+      const centerY = h * 0.45;
+      const radius = Math.min(w, h) * (0.24 + Math.sin(progress * Math.PI) * 0.04);
 
       const halo = ctx.createLinearGradient(centerX - radius, centerY, centerX + radius, centerY);
-      halo.addColorStop(0, "rgba(59, 130, 246, 0.45)");
-      halo.addColorStop(0.5, "rgba(255, 255, 255, 0.06)");
-      halo.addColorStop(1, "rgba(239, 68, 68, 0.45)");
+      halo.addColorStop(0, "rgba(59, 130, 246, 0.5)");
+      halo.addColorStop(0.5, "rgba(255, 255, 255, 0.08)");
+      halo.addColorStop(1, "rgba(239, 68, 68, 0.5)");
 
       ctx.save();
       ctx.beginPath();
@@ -592,41 +555,9 @@
       ctx.strokeStyle = halo;
       ctx.lineWidth = Math.max(1.5, w * 0.0014);
       ctx.stroke();
-
-      // Subtle studio light rays / diagonal haze beams
-      ctx.globalAlpha = 0.08;
-      ctx.fillStyle = "#3b82f6";
-      ctx.beginPath();
-      ctx.moveTo(0, 0);
-      ctx.lineTo(w * 0.45, h * 0.1 + Math.sin(timeSec * 0.4) * h * 0.05);
-      ctx.lineTo(w * 0.18, h);
-      ctx.lineTo(0, h);
-      ctx.closePath();
-      ctx.fill();
-
-      ctx.fillStyle = "#ef4444";
-      ctx.beginPath();
-      ctx.moveTo(w, 0);
-      ctx.lineTo(w * 0.55, h * 0.12 + Math.cos(timeSec * 0.35) * h * 0.05);
-      ctx.lineTo(w * 0.82, h);
-      ctx.lineTo(w, h);
-      ctx.closePath();
-      ctx.fill();
       ctx.restore();
-
-      // Minimalist floating studio dust particles
-      ctx.fillStyle = "rgba(255, 255, 255, 0.22)";
-      for (let i = 0; i < 36; i++) {
-        const px = ((i * 197.3 + timeSec * (12 + (i % 5) * 3)) % w);
-        const py = ((i * 311.7 - progress * h * 0.6 + h * 10) % h);
-        const pr = (i % 3) + 0.6;
-        ctx.beginPath();
-        ctx.arc(px, py, pr, 0, Math.PI * 2);
-        ctx.fill();
-      }
     }
 
-    // Track scroll progress
     window.addEventListener("scroll", () => {
       const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
       scrollFraction = maxScroll > 0 ? Math.min(1, Math.max(0, window.scrollY / maxScroll)) : 0;
@@ -634,7 +565,6 @@
       progressBar.style.width = `${scrollFraction * 100}%`;
     }, { passive: true });
 
-    // Smooth lerp render loop
     function animate(now) {
       const timeSec = now * 0.001;
       renderedFrame += (targetFrame - renderedFrame) * 0.08;
@@ -677,7 +607,7 @@
     revealEls.forEach((el) => observer.observe(el));
 
     // =========================================================================
-    // 3. TOAST & INTERACTIVE UI (CV BUTTON & CONTACT FORM)
+    // 3. TOAST & INTERACTIVE UI
     // =========================================================================
     const toast = document.getElementById("toast");
     const toastMessage = document.getElementById("toast-message");
@@ -693,7 +623,7 @@
     }
 
     document.getElementById("download-cv-btn").addEventListener("click", () => {
-      showToast("CV download requested — attach your PDF file as Saurabh_Manoharan_CV.pdf in your repo.");
+      showToast("CV download requested — attach Profile.pdf in your repo to enable direct download.");
     });
 
     document.getElementById("contact-form").addEventListener("submit", (e) => {
